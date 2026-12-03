@@ -3,6 +3,7 @@ display: grid;
 grid-template-areas: 
 "header header"
 "menu content"
+"menu2 content2"
 "footer footer";
 background-color: #2b2b2b;
 }
