@@ -20,8 +20,8 @@ img {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto auto 1fr;
     grid-template-areas:
-        "nav"
         "header"
+        "nav"
         "content";
     min-height: 100vh;
 }
@@ -58,7 +58,6 @@ img {
     text-decoration: underline;
 }
 
-/* Header with logo */
 .site-header {
     background: #404040;
     text-align: center;
